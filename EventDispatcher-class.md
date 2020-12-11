@@ -24,7 +24,7 @@ EventDispatcher->attachListener(string $eventName, $listener);
 class FooEvent {
     private $data = [];
     public function getEventData() {
-        return $this->data();
+        return $this->data;
     }
     public function setEventData(array $data) {
         $this->data = $data;
