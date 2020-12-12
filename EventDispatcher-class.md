@@ -1,6 +1,6 @@
 # Класс менеджера событий EventDispatcher
-
-
+1. [Методы](https://github.com/mobilecms-pro/cmsv3/wiki/EventDispatcher-class/_edit#%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B)
+2. [Примеры](https://github.com/mobilecms-pro/cmsv3/wiki/EventDispatcher-class/_edit#%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B)
 ### Методы:
 
 ```php
@@ -33,7 +33,11 @@ class FooEvent {
 ```
 Слушатель события
 ```php
-class FooEventListener {
 
+
+class FooEventListener {
+    public function fooEvent(object $event) {
+        
+    }
 }
 ```
